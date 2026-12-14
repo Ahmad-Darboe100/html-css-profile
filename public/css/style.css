@@ -297,6 +297,7 @@ a{
     background-color: #f0edf1;
     padding: 1rem;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 .service:hover{
